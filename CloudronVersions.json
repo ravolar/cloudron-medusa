@@ -1134,6 +1134,48 @@
             "creationDate": "Wed, 09 Dec 2026 18:45:49 GMT",
             "ts": "Wed, 09 Dec 2026 18:45:49 GMT",
             "publishState": "published"
+        },
+        "0.1.27": {
+            "manifest": {
+                "manifestVersion": 2,
+                "id": "ee.mugavauto.medusa",
+                "title": "Medusa (Mugav Auto)",
+                "tagline": "Бэкенд магазинов Ravolar на Medusa v2",
+                "description": "Бэкенд интернет-магазинов Ravolar / Mugav Auto на [Medusa](https://medusajs.com) v2: товары, цены, склады, доставка\n(Omniva, самовывоз), оплата EveryPay (LHV) — банковская ссылка и карта — и запасной Stripe, заказы и письма. Админка — `/app`, Store API — `/store`, Admin API — `/admin`.\n\nСборка из закрытого репозитория проекта; образ — в закрытом реестре. Пакет не предназначен для установки посторонними.\n",
+                "changelog": "* Omniva (коробка omniva 1.2.0): на странице «Omniva» вместо списка одного дня — все посылки за период (по умолчанию 30 дней), новые сверху, с фильтрами «Kõik / Saatmata / Printimata / Saadetud»\n* Лист передачи — по отмеченным посылкам за любую дату; кнопка есть и в блоке «Saatmata»\n* Medusa та же — 2.22.4; миграций базы нет\n",
+                "postInstallMessage": "Настройки магазина — `/app/data/env.sh` (File Manager), секреты `JWT_SECRET` и `COOKIE_SECRET` — `/app/data/.secrets/secrets.env`\n(Web Terminal). Без ключей обязательных функций (Stripe live, EveryPay live, Omniva, письма SMTP, R2) Medusa не стартует и пишет в журнал,\nкаких переменных нет. Порядок — README пакета `app/deploy/cloudron/` в репозитории проекта.\n",
+                "version": "0.1.27",
+                "upstreamVersion": "2.22.4",
+                "website": "https://medusajs.com",
+                "documentationUrl": "https://docs.medusajs.com",
+                "packagerName": "ravolar",
+                "packagerUrl": "https://github.com/ravolar/cloudron-medusa",
+                "packageUrl": "https://github.com/ravolar/cloudron-medusa",
+                "iconUrl": "https://raw.githubusercontent.com/ravolar/cloudron-medusa/main/logo.png",
+                "icon": "file://logo.png",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/ravolar/cloudron-medusa/main/logo.png"
+                ],
+                "tags": [
+                    "ecommerce",
+                    "shop",
+                    "medusa"
+                ],
+                "httpPort": 8000,
+                "healthCheckPath": "/health",
+                "configurePath": "/app",
+                "memoryLimit": 2684354560,
+                "addons": {
+                    "localstorage": {},
+                    "postgresql": {},
+                    "redis": {}
+                },
+                "minBoxVersion": "10.0.0",
+                "dockerImage": "ghcr.io/ravolar/mugavauto-medusa@sha256:2180184f00ad8a2d2e2738eeca439a76efba364850cd998e3c05302358e663d4"
+            },
+            "creationDate": "Wed, 09 Dec 2026 19:31:12 GMT",
+            "ts": "Wed, 09 Dec 2026 19:31:12 GMT",
+            "publishState": "published"
         }
     }
 }
